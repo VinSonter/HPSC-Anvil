@@ -1,0 +1,35 @@
+#!/bin/bash
+
+#SBATCH --job-name=HW-3         # Job name
+#SBATCH --output=HW-3.out        # Name of stdout output file
+#SBATCH --error=HW-3.err         # Name of stderr error file
+#SBATCH --partition=shared        # Queue (partition) name
+#SBATCH --nodes=1                 # Total # of nodes (must be 1 for serial)
+#SBATCH --ntasks=1                # Total # of cores to use (must be 1 for serial)
+#SBATCH --time=00:05:00           # Run time (hh:mm:ss)
+#SBATCH --account=SEE230009       # Name of class allocation
+#SBATCH --mail-user=vsonter@umassd.edu
+#SBATCH --mail-type=all           # Send email at begin and end of job
+echo "Hello"
+
+# Compile the MonteCarloPi.c file
+gcc -o monte_carlo_pi monte_carlo_pi.c -lm
+
+# Set the time format for timing measurements
+TIMEFORMAT=%R
+
+# Start running the trials
+echo "Trials started"
+for j in {0..5}; do
+    echo "Trial $j"
+    # Clear the content of the timing file
+    truncate -s 0 monte_cpu_timing_anvil$j.txt
+    # Loop through different values of k (7, 8, 9)
+    for i in {7..9}; do
+        # Capture timing information and program output in a variable
+        output=$( { time ./monte_carlo_pi $i; } 2>&1 )
+        echo "$output" | tee -a monte_cpu_timing_anvil$j.txt
+    done
+done
+echo "Trials ended"
+echo "Goodbye"

@@ -1,0 +1,8 @@
+N (Number of Samples): 10000000, Threads: 1, Integral: 2.34829e+12, Time: 3.699666 s
+N (Number of Samples): 20000000, Threads: 2, Integral: 2.34833e+12, Time: 3.698891 s
+N (Number of Samples): 40000000, Threads: 4, Integral: 2.34840e+12, Time: 3.703730 s
+N (Number of Samples): 80000000, Threads: 8, Integral: 2.34837e+12, Time: 3.711206 s
+N (Number of Samples): 160000000, Threads: 16, Integral: 2.34836e+12, Time: 3.711714 s
+N (Number of Samples): 320000000, Threads: 32, Integral: 2.34837e+12, Time: 3.715117 s
+N (Number of Samples): 640000000, Threads: 64, Integral: 2.34837e+12, Time: 3.712188 s
+N (Number of Samples): 1280000000, Threads: 128, Integral: 2.34836e+12, Time: 4.570160 s

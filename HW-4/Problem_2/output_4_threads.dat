@@ -1,0 +1,30 @@
+N (Number of Samples): 100
+Integral approximation: 8.89382e+02
+Relative error: 1.31463e-01
+N (Number of Samples): 1000
+Integral approximation: 9.28870e+02
+Relative error: 9.29008e-02
+N (Number of Samples): 10000
+Integral approximation: 1.03665e+03
+Relative error: 1.23558e-02
+N (Number of Samples): 100000
+Integral approximation: 1.01809e+03
+Relative error: 5.77456e-03
+N (Number of Samples): 1000000
+Integral approximation: 1.02199e+03
+Relative error: 1.95819e-03
+N (Number of Samples): 10000000
+Integral approximation: 1.02398e+03
+Relative error: 2.30076e-05
+N (Number of Samples): 100000000
+Integral approximation: 1.02396e+03
+Relative error: 3.98594e-05
+N (Number of Samples): 1000000000
+Integral approximation: 1.02400e+03
+Relative error: 2.61184e-06
+N (Number of Samples): 10000000000
+Integral approximation: 1.44391e+02
+Relative error: 8.58994e-01
+N (Number of Samples): 100000000000
+Integral approximation: 1.24493e+01
+Relative error: 9.87843e-01
